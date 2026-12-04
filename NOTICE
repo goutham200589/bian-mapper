@@ -1,0 +1,12 @@
+bian-mapper
+Copyright 2026 Goutham Karthik Ramasamy
+
+This product includes Service Domain names, descriptions and operation summaries
+derived from the BIAN (Banking Industry Architecture Network) Service Landscape v14
+semantic API definitions, published under the Apache License 2.0.
+
+The companion model (bian-qwen3-4b) is a LoRA fine-tune of Qwen3-4B
+(https://huggingface.co/Qwen/Qwen3-4B), Copyright Alibaba Cloud,
+licensed under the Apache License 2.0.
+
+Embeddings are computed with BAAI/bge-m3 (MIT License).

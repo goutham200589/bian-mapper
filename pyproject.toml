@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bian-mapper"
+version = "0.1.0"
+description = "Map free-text banking requirements to BIAN v14 Service Domains with a fine-tuned small language model"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.10"
+authors = [{ name = "Goutham Karthik Ramasamy" }]
+keywords = ["BIAN", "banking", "enterprise architecture", "service domains", "LLM", "RAG"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "numpy>=1.24",
+  "ollama>=0.5",
+  "FlagEmbedding>=1.2",
+]
+
+[project.scripts]
+bian-map = "bian_mapper.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/goutham200589/bian-mapper"
+Model = "https://huggingface.co/goutham/bian-qwen3-4b"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bian_mapper"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/bian_mapper", "README.md", "LICENSE", "NOTICE", "tools", "tests"]

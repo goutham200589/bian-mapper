@@ -1,0 +1,8 @@
+{
+  "collection": "bian_sds",
+  "dense_distance": "cosine",
+  "sparse_modifier": null,
+  "rrf_k": 2,
+  "prefetch_factor": 2,
+  "tie_break": "id_asc"
+}
