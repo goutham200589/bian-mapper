@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "bian-mapper"
-version = "0.1.0"
+version = "0.1.1"
 description = "Map free-text banking requirements to BIAN v14 Service Domains with a fine-tuned small language model"
 readme = "README.md"
 license = "Apache-2.0"
@@ -28,7 +28,7 @@ bian-map = "bian_mapper.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/goutham200589/bian-mapper"
-Model = "https://huggingface.co/goutham/bian-qwen3-4b"
+Model = "https://huggingface.co/gouthamramasamy/bian-qwen3-4b"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/bian_mapper"]
